@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b1b1b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orbitGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0f0f0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f0f0f0" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#f0f0f0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a3a3a"/>
+      <stop offset="50%" stop-color="#1f1f1f"/>
+      <stop offset="100%" stop-color="#333333"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="338" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Obsidian Surface -->
+    <rect x="0" y="0" width="1200" height="340" fill="#0d0d0d"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#grid)" opacity="0.9"/>
+
+    <!-- Subtle Ambient Glow behind Orbit -->
+    <circle cx="940" cy="175" r="210" fill="url(#orbitGlow)"/>
+
+    <!-- Subtle Vertical Scan Band -->
+    <rect x="0" y="-60" width="1200" height="60" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-60;340;-60" dur="9s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Corner Registration Marks -->
+    <path d="M 24 38 L 24 24 L 38 24" stroke="#525252" stroke-width="1.2"/>
+    <path d="M 1176 38 L 1176 24 L 1162 24" stroke="#525252" stroke-width="1.2"/>
+    <path d="M 24 302 L 24 316 L 38 316" stroke="#525252" stroke-width="1.2"/>
+    <path d="M 1176 302 L 1176 316 L 1162 316" stroke="#525252" stroke-width="1.2"/>
+
+    <!-- Top Telemetry Bar -->
+    <line x1="48" y1="54" x2="1152" y2="54" stroke="#222222" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">
+      <text x="52" y="42" fill="#7a7a7a">SYS // NODE: <tspan fill="#e0e0e0">HNILEE-01</tspan></text>
+      <text x="275" y="42" fill="#3a3a3a">|</text>
+      <text x="300" y="42" fill="#7a7a7a">SECTOR: <tspan fill="#b8b8b8">ID · UTC+7</tspan></text>
+      <text x="488" y="42" fill="#3a3a3a">|</text>
+      <text x="512" y="42" fill="#7a7a7a">ORBIT: <tspan fill="#b8b8b8">FULL-STACK / AI</tspan></text>
+
+      <!-- Live Status Pill -->
+      <rect x="944" y="25" width="208" height="22" rx="11" fill="#161616" stroke="#2c2c2c" stroke-width="1"/>
+      <circle cx="961" cy="36" r="3.5" fill="#4ade80">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="961" cy="36" r="7" fill="none" stroke="#4ade80" stroke-width="1" opacity="0.45">
+        <animate attributeName="r" values="4;10;4" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="976" y="40" fill="#e5e5e5" font-size="10" letter-spacing="1.6">AVAILABLE FOR WORK</text>
+    </g>
+
+    <!-- Left Typography Block -->
+    <g transform="translate(56, 112)">
+      <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#737373" letter-spacing="3.5">
+        OPERATOR PROFILE // 001
+      </text>
+
+      <text x="0" y="54" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#f5f5f5" letter-spacing="3.5">
+        ARYA PANNADANA
+      </text>
+
+      <text x="0" y="92" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#8f8f8f" letter-spacing="5">
+        FULL-STACK WEB DEVELOPER
+      </text>
+
+      <!-- Subtle Accent Rule -->
+      <line x1="0" y1="112" x2="78" y2="112" stroke="#f0f0f0" stroke-width="1.5"/>
+      <line x1="86" y1="112" x2="220" y2="112" stroke="#2c2c2c" stroke-width="1"/>
+
+      <!-- Subtitle with blinking cursor -->
+      <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a3a3a3" letter-spacing="0.6">
+        &gt; Information Systems @ UMN · Building fast, intuitive digital products
+        <tspan fill="#f0f0f0">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan>
+      </text>
+    </g>
+
+    <!-- Right Orbital Telemetry Reticle -->
+    <g transform="translate(950, 178)">
+      <!-- Static Crosshairs -->
+      <line x1="-132" y1="0" x2="132" y2="0" stroke="#1f1f1f" stroke-width="1" stroke-dasharray="3 5"/>
+      <line x1="0" y1="-108" x2="0" y2="108" stroke="#1f1f1f" stroke-width="1" stroke-dasharray="3 5"/>
+
+      <!-- Outer Orbit Ring -->
+      <circle cx="0" cy="0" r="106" stroke="#292929" stroke-width="1" stroke-dasharray="6 6"/>
+
+      <!-- Mid Orbit Ring -->
+      <circle cx="0" cy="0" r="76" stroke="#303030" stroke-width="1"/>
+
+      <!-- Inner Orbit Ring -->
+      <circle cx="0" cy="0" r="46" stroke="#262626" stroke-width="1"/>
+
+      <!-- Sweeping Radar Arc -->
+      <g>
+        <path d="M 0 -106 A 106 106 0 0 1 92 -53" stroke="#e5e5e5" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Counter-rotating Mid Arc -->
+      <g>
+        <path d="M -76 0 A 76 76 0 0 1 0 -76" stroke="#737373" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="0" cy="-76" r="3.5" fill="#f0f0f0"/>
+        <circle cx="-76" cy="0" r="2.2" fill="#888888"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Inner Orbiting Node -->
+      <g>
+        <circle cx="46" cy="0" r="2.8" fill="#d4d4d4"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="8s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Outer Orbiting Node -->
+      <g>
+        <circle cx="0" cy="106" r="3.2" fill="#f5f5f5"/>
+        <circle cx="0" cy="106" r="7" fill="none" stroke="#525252" stroke-width="1"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Center Core Emblem -->
+      <circle cx="0" cy="0" r="22" fill="#141414" stroke="#3f3f3f" stroke-width="1"/>
+      <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#f0f0f0" letter-spacing="1.5">HN</text>
+
+      <!-- Minimal Orbital Labels -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#6b6b6b" letter-spacing="1.5">
+        <rect x="86" y="-82" width="42" height="16" rx="4" fill="#111111" stroke="#282828"/>
+        <text x="107" y="-71" text-anchor="middle" fill="#b5b5b5">NEXT</text>
+
+        <rect x="-136" y="-58" width="52" height="16" rx="4" fill="#111111" stroke="#282828"/>
+        <text x="-110" y="-47" text-anchor="middle" fill="#b5b5b5">LARAVEL</text>
+
+        <rect x="-126" y="52" width="38" height="16" rx="4" fill="#111111" stroke="#282828"/>
+        <text x="-107" y="63" text-anchor="middle" fill="#b5b5b5">TS</text>
+
+        <rect x="84" y="58" width="44" height="16" rx="4" fill="#111111" stroke="#282828"/>
+        <text x="106" y="69" text-anchor="middle" fill="#b5b5b5">AI</text>
+      </g>
+    </g>
+
+    <!-- Bottom Telemetry Footer Strip -->
+    <line x1="48" y1="286" x2="1152" y2="286" stroke="#222222" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#666666" letter-spacing="1.8">
+      <text x="52" y="309">COORDS: 6.2567° S, 106.6184° E</text>
+      <text x="600" y="309" text-anchor="middle" fill="#525252">GITHUB.COM/HNILEE</text>
+      <text x="1148" y="309" text-anchor="end">TELEMETRY ↓ SCROLL</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="338" rx="18" stroke="url(#borderGrad)" stroke-width="1.2"/>
+</svg>
