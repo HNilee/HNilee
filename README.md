@@ -67,9 +67,20 @@ Tech stack yang sehari-hari digunakan untuk membangun web app modern, backend sk
     <td>
       <img src="https://img.shields.io/badge/Docker-141414?style=flat-square&logo=docker&logoColor=f0f0f0" alt="Docker" />
       <img src="https://img.shields.io/badge/Vercel-141414?style=flat-square&logo=vercel&logoColor=f0f0f0" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Cloudflare-141414?style=flat-square&logo=cloudflare&logoColor=f0f0f0" alt="Cloudflare" />
       <img src="https://img.shields.io/badge/Figma-141414?style=flat-square&logo=figma&logoColor=f0f0f0" alt="Figma" />
       <img src="https://img.shields.io/badge/Anaconda-141414?style=flat-square&logo=anaconda&logoColor=f0f0f0" alt="Anaconda" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>INTEGRATIONS &amp; SERVICES</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cloudflare-141414?style=flat-square&logo=cloudflare&logoColor=f0f0f0" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Shadcn%2Fui-141414?style=flat-square&logo=shadcnui&logoColor=f0f0f0" alt="Shadcn/ui" />
+      <img src="https://img.shields.io/badge/Midtrans-141414?style=flat-square" alt="Midtrans" />
+      <img src="https://img.shields.io/badge/MyDomainesia-141414?style=flat-square" alt="MyDomainesia" />
+      <img src="https://img.shields.io/badge/Fonnte-141414?style=flat-square" alt="Fonnte" />
+      <img src="https://img.shields.io/badge/n8n-141414?style=flat-square&logo=n8n&logoColor=f0f0f0" alt="n8n" />
+      <img src="https://img.shields.io/badge/OpenRouter-141414?style=flat-square&logo=openrouter&logoColor=f0f0f0" alt="OpenRouter" />
     </td>
   </tr>
 </table>
